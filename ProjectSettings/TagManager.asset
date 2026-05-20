@@ -39,6 +39,9 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: air
+    uniqueID: 2096836293
+    locked: 0
   - name: Ground
     uniqueID: 308649411
     locked: 0
