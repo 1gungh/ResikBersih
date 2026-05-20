@@ -50,6 +50,48 @@ TemporaryDependencyNodeTargetIdentifier=netstandard2.1
 /warnaserror+:NU1605
 
 [sourceFiles]
+Assets/Creator Kit - RPG/
+ Cutscene/Runtime/Cutscene.cs
+ Scripts/Core/
+  Event.cs
+  HeapQueue.cs
+  InstanceRegister.cs
+  InstanceTracker.cs
+  Schedule.cs
+ Scripts/Gameplay/
+  AnimationBatchController.cs
+  CameraController.cs
+  CharacterController2D.cs
+  CloudSystem.cs
+  ConversationOption.cs
+  ConversationPiece.cs
+  ConversationScript.cs
+  FadingSprite.cs
+  FadingSpriteSystem.cs
+  FootstepTimer.cs
+  GameController.cs
+  GameModel.cs
+  InputController.cs
+  InventoryItem.cs
+  MusicController.cs
+  NPCController.cs
+  Quest.cs
+  ShowConversation.cs
+  StartQuest.cs
+  StopTalking.cs
+  StoryItem.cs
+ Scripts/Tiles/Custom/
+  FenceTile.cs
+  PipelineTile.cs
+ Scripts/UI/
+  DialogController.cs
+  DialogLayout.cs
+  InventoryController.cs
+  MessageBar.cs
+  SpriteButton.cs
+  SpriteUIElement.cs
+  TranslationAnimation.cs
+  UserInterfaceAudio.cs
 Assets/Scripts/
  Player Controls.cs
  PlayerController.cs
