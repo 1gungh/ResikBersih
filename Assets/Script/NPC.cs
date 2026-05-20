@@ -11,9 +11,16 @@ public class NPC : MonoBehaviour, IInteractable
     public TMP_Text dialogueText, nameText;
     public Image portraitImage;
 
+
     private int dialogueIndex;
     private bool isTyping, isDialogueActive;
-  
+
+    private bool playerNearby;
+
+    [Header("Systems")]
+    
+    public RandomSpawner trashSpawner;
+
     public bool CanInteract()
     {
         return !isDialogueActive;
@@ -21,7 +28,6 @@ public class NPC : MonoBehaviour, IInteractable
 
     public void Interact()
     {
-        // If no dialogue data or the game is paused and no dialogue is active
         if (dialogueData == null || (PauseController.IsGamePaused && !isDialogueActive))
             return;
 
@@ -48,7 +54,6 @@ public class NPC : MonoBehaviour, IInteractable
 
         StartCoroutine(TypeLine());
     }
-
 
     void NextLine()
     {
@@ -85,47 +90,54 @@ public class NPC : MonoBehaviour, IInteractable
             dialogueData.autoProgressLines[dialogueIndex])
         {
             yield return new WaitForSecondsRealtime(dialogueData.autoProgressDelay);
-
             NextLine();
         }
     }
 
-    private bool playerNearby;
-
-private void OnTriggerEnter2D(Collider2D other)
-{
-    if(other.CompareTag("Player"))
+    private void OnTriggerEnter2D(Collider2D other)
     {
-        playerNearby = true;
+        if (other.CompareTag("Player"))
+        {
+            playerNearby = true;
+        }
     }
-}
 
-private void OnTriggerExit2D(Collider2D other)
-{
-    if(other.CompareTag("Player"))
+    private void OnTriggerExit2D(Collider2D other)
     {
-        playerNearby = false;
+        if (other.CompareTag("Player"))
+        {
+            playerNearby = false;
+        }
     }
-}
 
-private void Update()
-{
-    if(playerNearby && Input.GetKeyDown(KeyCode.E))
+    private void Update()
     {
-        Interact();
+        if (playerNearby && Input.GetKeyDown(KeyCode.E))
+        {
+            Interact();
+        }
     }
-}
 
     public void EndDialogue()
+{
+    StopAllCoroutines();
+    isDialogueActive = false;
+
+    dialogueText.SetText("");
+    dialoguePanel.SetActive(false);
+
+    PauseController.SetPause(false);
+
+    if (trashSpawner != null)
     {
-        StopAllCoroutines();
-        isDialogueActive = false;
-        dialogueText.SetText("");
-        dialoguePanel.SetActive(false);
-        PauseController.SetPause(false);
+        trashSpawner.SpawnObjects();
+    }
+    else
+    {
+        Debug.Log("TRASHSPAWNER BELUM DIISI");
     }
 
-    public void interact()
+   }    public void interact()
     {
         throw new System.NotImplementedException();
     }

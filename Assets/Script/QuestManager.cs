@@ -3,23 +3,22 @@ using UnityEngine;
 public class QuestManager : MonoBehaviour
 {
     public int sampahTerkumpul = 0;
-    public int targetSampah = 1;
+    public int targetSampah = 8;
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        Debug.Log("KENA: " + other.name);
-
         if (other.CompareTag("trash"))
         {
             sampahTerkumpul++;
 
-            Debug.Log("Sampah terkumpul: " + sampahTerkumpul);
+            Debug.Log("Sampah terkumpul: " + sampahTerkumpul + "/" + targetSampah);
 
             Destroy(other.gameObject);
 
             if (sampahTerkumpul >= targetSampah)
             {
-                Debug.Log("QUEST SELESAI!");
+                Debug.Log("QUEST SELESAI! YOU WIN!");
+                Time.timeScale = 0f;
             }
         }
     }

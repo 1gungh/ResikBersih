@@ -66,5 +66,8 @@ TagManager:
   - name: TopDecoration
     uniqueID: 632309365
     locked: 0
+  - name: trash
+    uniqueID: 3274228661
+    locked: 0
   m_RenderingLayers:
   - Default
