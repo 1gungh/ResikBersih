@@ -57,6 +57,9 @@ TagManager:
   - name: Character
     uniqueID: 1750798615
     locked: 0
+  - name: NPC
+    uniqueID: 4283491497
+    locked: 0
   - name: WalkInBehind
     uniqueID: 2965938421
     locked: 0

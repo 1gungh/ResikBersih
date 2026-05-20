@@ -1031,7 +1031,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -17.90802, y: 8.91173, z: -10}
+  m_LocalPosition: {x: -21.538263, y: 8.90312, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1166,7 +1166,7 @@ TilemapRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1329028875
-  m_SortingLayer: 6
+  m_SortingLayer: 7
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
@@ -2976,7 +2976,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 00000000031004bbf5a0c8b02b23a5b317115b68571426e27546b025a3b69dea
+  m_ApplyToSortingLayers: 00000000031004bbf5a0c8b02b23a5b317115b68571426e27546b025a3b69deaa9e450ff
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -11664,7 +11664,7 @@ RectTransform:
   - {fileID: 673922358}
   - {fileID: 1575385499}
   - {fileID: 1679998834}
-  m_Father: {fileID: 2084795038}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
@@ -32222,8 +32222,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1634323627}
+  m_Children: []
   m_Father: {fileID: 2022516348}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!483693784 &2084795039
@@ -32272,7 +32271,7 @@ TilemapRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 632309365
-  m_SortingLayer: 7
+  m_SortingLayer: 8
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
@@ -32535,6 +32534,7 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 1764317651}
   - {fileID: 2022516348}
+  - {fileID: 1634323627}
   - {fileID: 2127992621}
   - {fileID: 136266814}
   - {fileID: 1005951517}
