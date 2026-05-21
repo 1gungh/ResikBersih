@@ -4,28 +4,40 @@ using UnityEngine;
 
 public class RandomSpawner : MonoBehaviour
 {
-    public GameObject itemPrefab;
+    [Header("Spawn Settings")]
+    public float spawnDelay = 0.1f;
 
-    public int jumlahSpawn = 10;
-    public float radius = 5f;
+    private bool hasSpawned = false;
+
+    private void Awake()
+    {
+        // Sembunyikan semua children (sampah) di awal
+        foreach (Transform child in transform)
+            child.gameObject.SetActive(false);
+    }
 
     public void SpawnObjects()
     {
-        for (int i = 0; i < jumlahSpawn; i++)
-        {
-            Vector2 randomCircle = Random.insideUnitCircle * radius;
-
-            Vector3 randomPos = transform.position +
-                new Vector3(randomCircle.x, randomCircle.y, 0);
-
-            Instantiate(itemPrefab, randomPos, Quaternion.identity);
-        }
+        if (hasSpawned) return;
+        StartCoroutine(RevealTrash());
     }
 
-    private void OnDrawGizmos()
+    private IEnumerator RevealTrash()
     {
-        Gizmos.color = Color.green;
+        hasSpawned = true;
+        int count = 0;
 
-        Gizmos.DrawWireSphere(transform.position, radius);
+        foreach (Transform child in transform)
+        {
+            child.gameObject.SetActive(true);
+            count++;
+            yield return new WaitForSeconds(spawnDelay);
+        }
+
+        Debug.Log($"[RandomSpawner] {count} sampah muncul!");
+
+        QuestManager questManager = FindFirstObjectByType<QuestManager>();
+        if (questManager != null)
+            questManager.StartQuest(count);
     }
 }
