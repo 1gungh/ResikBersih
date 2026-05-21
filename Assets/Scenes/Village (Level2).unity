@@ -1245,7 +1245,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -28.94434, y: 8.88557, z: -10}
+  m_LocalPosition: {x: -21.079603, y: 8.9042, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1397,6 +1397,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   moveSpeed: 2
   target: {fileID: 1764317651}
+  damage: 1
 --- !u!1 &562069162
 GameObject:
   m_ObjectHideFlags: 0
@@ -4776,6 +4777,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 01d82a2d6e9266348855cb32dc5ff408, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  spawnDelay: 0.3
 --- !u!4 &1056632684
 Transform:
   m_ObjectHideFlags: 0
@@ -8118,6 +8120,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2104430376771882482, guid: 08d40346938d41542991603e837b28b8, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2600839309187337845, guid: 08d40346938d41542991603e837b28b8, type: 3}
       propertyPath: m_LocalPosition.x
       value: -29.71793
@@ -28028,6 +28034,29 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &1986767297
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1986767283}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 158469d38c0668647b4e05f5f00b6fda, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  maxHealth: 6
+  invincibleDuration: 0.3
+  heartImages:
+  - {fileID: 1232130778}
+  - {fileID: 718463060}
+  - {fileID: 108560327}
+  - {fileID: 449054133}
+  - {fileID: 1634752056}
+  - {fileID: 1753780675}
+  heartFull: {fileID: -775342096842758236, guid: 275d2299fe281e243873f507d811a032, type: 3}
+  heartEmpty: {fileID: -8597492760561399257, guid: 275d2299fe281e243873f507d811a032, type: 3}
 --- !u!1 &1995525198
 GameObject:
   m_ObjectHideFlags: 0
@@ -28184,7 +28213,7 @@ MonoBehaviour:
   dialogueText: {fileID: 79988610}
   nameText: {fileID: 2024482924}
   portraitImage: {fileID: 811179673}
-  trashSpawner: {fileID: 0}
+  trashSpawner: {fileID: 1056632683}
 --- !u!1 &2011916482 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6192219658127503827, guid: edb0bd956aa22c0429a7c381d5361e87, type: 3}
@@ -29084,9 +29113,45 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4376597243252145509, guid: 2925961a6dbd9f0458676ff5261c8fe5, type: 3}
+      propertyPath: questPanel
+      value: 
+      objectReference: {fileID: 1202418023}
+    - target: {fileID: 4376597243252145509, guid: 2925961a6dbd9f0458676ff5261c8fe5, type: 3}
       propertyPath: targetSampah
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 4376597243252145509, guid: 2925961a6dbd9f0458676ff5261c8fe5, type: 3}
+      propertyPath: trashCountText
+      value: 
+      objectReference: {fileID: 1945060303}
+    - target: {fileID: 4376597243252145509, guid: 2925961a6dbd9f0458676ff5261c8fe5, type: 3}
+      propertyPath: questProgressText
+      value: 
+      objectReference: {fileID: 1945060303}
+    - target: {fileID: 4376597243252145509, guid: 2925961a6dbd9f0458676ff5261c8fe5, type: 3}
+      propertyPath: enemies.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376597243252145509, guid: 2925961a6dbd9f0458676ff5261c8fe5, type: 3}
+      propertyPath: 'enemies.Array.data[0]'
+      value: 
+      objectReference: {fileID: 556755458}
+    - target: {fileID: 4376597243252145509, guid: 2925961a6dbd9f0458676ff5261c8fe5, type: 3}
+      propertyPath: 'enemies.Array.data[1]'
+      value: 
+      objectReference: {fileID: 556755458}
+    - target: {fileID: 4376597243252145509, guid: 2925961a6dbd9f0458676ff5261c8fe5, type: 3}
+      propertyPath: 'enemies.Array.data[2]'
+      value: 
+      objectReference: {fileID: 556755458}
+    - target: {fileID: 4376597243252145509, guid: 2925961a6dbd9f0458676ff5261c8fe5, type: 3}
+      propertyPath: 'enemies.Array.data[3]'
+      value: 
+      objectReference: {fileID: 556755458}
+    - target: {fileID: 4376597243252145509, guid: 2925961a6dbd9f0458676ff5261c8fe5, type: 3}
+      propertyPath: 'enemies.Array.data[4]'
+      value: 
+      objectReference: {fileID: 556755458}
     - target: {fileID: 6058768268229533883, guid: 2925961a6dbd9f0458676ff5261c8fe5, type: 3}
       propertyPath: m_Name
       value: Player
@@ -29099,6 +29164,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6058768268229533883, guid: 2925961a6dbd9f0458676ff5261c8fe5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1986767291}
+    - targetCorrespondingSourceObject: {fileID: 6058768268229533883, guid: 2925961a6dbd9f0458676ff5261c8fe5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1986767297}
   m_SourcePrefab: {fileID: 100100000, guid: 2925961a6dbd9f0458676ff5261c8fe5, type: 3}
 --- !u!1001 &4522033122929543810
 PrefabInstance:
