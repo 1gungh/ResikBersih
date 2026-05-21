@@ -51,11 +51,17 @@ TagManager:
   - name: decoration
     uniqueID: 2885018245
     locked: 0
+  - name: bagian_bawah
+    uniqueID: 2528027143
+    locked: 0
   - name: Player
     uniqueID: 3483903065
     locked: 0
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: bagian_atas
+    uniqueID: 2784666729
     locked: 0
   m_RenderingLayers:
   - Default
