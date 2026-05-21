@@ -200,6 +200,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: box tile 32x32 2_4
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 0
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0551c205aaa6d534394ac8eb21b2b6df
+      internalID: 728327423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -220,6 +242,7 @@ TextureImporter:
       box tile 32x32 2_1: 1437670089
       box tile 32x32 2_2: -964769247
       box tile 32x32 2_3: -399022253
+      box tile 32x32 2_4: 728327423
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
