@@ -3,34 +3,49 @@ using TMPro;
 
 public class QuestManager : MonoBehaviour
 {
-    [Header("UI")]
-    public TMP_Text questProgressText;
+    [Header("Trash UI")]
+    public TMP_Text trashCountText;
     public GameObject questPanel;
+
+    [Header("Enemy Settings")]
+    [Tooltip("Drag 5 enemy dari Hierarchy ke sini")]
+    public GameObject[] enemies;
+    [Tooltip("Setiap berapa sampah = 1 enemy destroy")]
+    public int trashPerEnemy = 3;
 
     private int totalTrash;
     private int collectedTrash;
+    private int enemiesKilled = 0;
     private bool questActive = false;
 
     private void Start()
     {
         if (questPanel != null)
             questPanel.SetActive(false);
-
-        StartQuest(15); // TEMP untuk testing
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        Debug.Log($"Trigger hit: {other.gameObject.name} | Tag: {other.tag} | questActive: {questActive}");
-
         if (!questActive) return;
 
         if (other.CompareTag("trash"))
         {
             collectedTrash++;
             UpdateUI();
-            Debug.Log($"[QuestManager] Sampah diambil! {collectedTrash}/{totalTrash}");
             Destroy(other.gameObject);
+            Debug.Log($"[QuestManager] Sampah diambil! {collectedTrash}/{totalTrash}");
+
+            // Cek apakah harus destroy enemy berikutnya
+            int shouldKill = collectedTrash / trashPerEnemy;
+            while (enemiesKilled < shouldKill && enemiesKilled < enemies.Length)
+            {
+                if (enemies[enemiesKilled] != null)
+                {
+                    Debug.Log($"[QuestManager] Enemy {enemiesKilled + 1} destroyed!");
+                    Destroy(enemies[enemiesKilled]);
+                }
+                enemiesKilled++;
+            }
 
             if (collectedTrash >= totalTrash)
                 CompleteQuest();
@@ -50,27 +65,18 @@ public class QuestManager : MonoBehaviour
         Debug.Log($"[QuestManager] Quest dimulai! Kumpulkan {totalTrash} sampah.");
     }
 
-    public void OnTrashCollected()
-    {
-        if (!questActive) return;
-        collectedTrash++;
-        UpdateUI();
-        if (collectedTrash >= totalTrash)
-            CompleteQuest();
-    }
-
     private void UpdateUI()
     {
-        if (questProgressText != null)
-            questProgressText.SetText($"Sampah: {collectedTrash}/{totalTrash}");
+        if (trashCountText != null)
+            trashCountText.SetText($"{collectedTrash} / {totalTrash}");
     }
 
     private void CompleteQuest()
     {
         questActive = false;
         Debug.Log("[QuestManager] Quest selesai!");
-        if (questProgressText != null)
-            questProgressText.SetText("Quest Selesai! ✓");
+        if (trashCountText != null)
+            trashCountText.SetText($"{totalTrash} / {totalTrash}");
     }
 
     public bool IsQuestActive() => questActive;
