@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 473e79156604eb64c985791e05d5297a
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 296458
+  packageName: Dungeon Tale - Fantasy RPG Sprites FX Tileset
+  packageVersion: 1.0
+  assetPath: Assets/Tileset/Dungeon Tale/Assets/Materials/Shaders/LutLight.hlsl
+  uploadId: 693043

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 64b70b29e798352458291618477b0a63
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 149309
+  packageName: 'Creator Kit: RPG'
+  packageVersion: 2.0
+  assetPath: Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/WaterAnimated/Water_TopLeft.asset
+  uploadId: 901168

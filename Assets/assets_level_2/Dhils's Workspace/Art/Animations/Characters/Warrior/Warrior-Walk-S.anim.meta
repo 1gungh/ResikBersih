@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 93d1cd89c3cc70745a74da4af7d866cf
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 149309
+  packageName: 'Creator Kit: RPG'
+  packageVersion: 2.0
+  assetPath: Assets/Creator Kit - RPG/Art/Animations/Characters/Warrior/Warrior-Walk-S.anim
+  uploadId: 901168

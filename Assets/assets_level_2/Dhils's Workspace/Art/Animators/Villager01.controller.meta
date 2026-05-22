@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e827fc85ba5cc4f49a8706c11d602941
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 149309
+  packageName: 'Creator Kit: RPG'
+  packageVersion: 2.0
+  assetPath: Assets/Creator Kit - RPG/Art/Animators/Villager01.controller
+  uploadId: 901168

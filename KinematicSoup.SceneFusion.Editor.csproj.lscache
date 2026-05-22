@@ -123,7 +123,7 @@ Packages/com.kinematicsoup.scenefusion2lite/Source/Editor/
 Temp/obj/KinematicSoup.SceneFusion.Editor/.NETStandard,Version=v2.1.AssemblyAttributes.cs
 
 [metadataReferences]
-../../../../../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/Managed/
+../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/Managed/
  UnityEditor.Graphs.dll
  UnityEngine/
   UnityEditor.AccessibilityModule.dll
@@ -263,10 +263,10 @@ Temp/obj/KinematicSoup.SceneFusion.Editor/.NETStandard,Version=v2.1.AssemblyAttr
   UnityEngine.VRModule.dll
   UnityEngine.WindModule.dll
   UnityEngine.XRModule.dll
-../../../../../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/
+../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/PlaybackEngines/
  WebGLSupport/UnityEditor.WebGL.Extensions.dll
  WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-../../../../../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/
+../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/
  Microsoft.Win32.Primitives.dll
  netstandard.dll
  System.AppContext.dll
@@ -375,7 +375,7 @@ Temp/obj/KinematicSoup.SceneFusion.Editor/.NETStandard,Version=v2.1.AssemblyAttr
  System.Xml.XmlSerializer.dll
  System.Xml.XPath.dll
  System.Xml.XPath.XDocument.dll
-../../../../../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/
+../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/
  Microsoft.CSharp.dll
  mscorlib.dll
  System.ComponentModel.Composition.dll
@@ -418,7 +418,7 @@ Packages/com.kinematicsoup.scenefusion2lite/
 Temp/bin/Debug/KinematicSoup.SceneFusion.dll
 
 [analyzerReferences]
-../../../../../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/
+../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/
  Unity.Properties.SourceGenerator.dll
  Unity.SourceGenerators.dll
  Unity.UIToolkit.SourceGenerator.dll

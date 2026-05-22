@@ -50,7 +50,7 @@ TemporaryDependencyNodeTargetIdentifier=netstandard2.1
 /warnaserror+:NU1605
 
 [sourceFiles]
-Assets/Creator Kit - RPG/
+Assets/assets_level_1/Creator Kit - RPG/
  Cutscene/Runtime/Cutscene.cs
  Scripts/Core/
   Event.cs
@@ -92,14 +92,29 @@ Assets/Creator Kit - RPG/
   SpriteUIElement.cs
   TranslationAnimation.cs
   UserInterfaceAudio.cs
-Assets/Scripts/
+Assets/assets_level_1/Scripts/
  Player Controls.cs
  PlayerController.cs
  SceneChanger.cs
+Assets/assets_level_2/
+ Dhils's Workspace/NPC/NPCDialogue.cs
+ Script/
+  CameraFollow.cs
+  enemy.cs
+  IInteractable.cs
+  MainMenuController.cs
+  NPC.cs
+  PauseController.cs
+  PauseMenuController.cs
+  playerhealth.cs
+  PlayerInputActions.cs
+  PlayerMovement.cs
+  QuestManager.cs
+  RandomSpawner.cs
 Temp/obj/Assembly-CSharp/.NETStandard,Version=v2.1.AssemblyAttributes.cs
 
 [metadataReferences]
-../../../../../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/Managed/UnityEngine/
+../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/Managed/UnityEngine/
  UnityEditor.AccessibilityModule.dll
  UnityEditor.AdaptivePerformanceModule.dll
  UnityEditor.AssetComplianceModule.dll
@@ -234,7 +249,7 @@ Temp/obj/Assembly-CSharp/.NETStandard,Version=v2.1.AssemblyAttributes.cs
  UnityEngine.VRModule.dll
  UnityEngine.WindModule.dll
  UnityEngine.XRModule.dll
-../../../../../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/
+../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/
  mscorlib.dll
  System.ComponentModel.Composition.dll
  System.Core.dll
@@ -252,7 +267,7 @@ Temp/obj/Assembly-CSharp/.NETStandard,Version=v2.1.AssemblyAttributes.cs
  System.Xml.dll
  System.Xml.Linq.dll
  System.Xml.Serialization.dll
-../../../../../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/
+../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/
  Microsoft.Win32.Primitives.dll
  System.AppContext.dll
  System.Buffers.dll
@@ -356,7 +371,7 @@ Temp/obj/Assembly-CSharp/.NETStandard,Version=v2.1.AssemblyAttributes.cs
  System.Xml.XmlSerializer.dll
  System.Xml.XPath.dll
  System.Xml.XPath.XDocument.dll
-../../../../../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/NetStandard/
+../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/NetStandard/
  Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll
  ref/2.1.0/netstandard.dll
 Library/PackageCache/com.unity.collections@aea9d3bd5e19/
@@ -449,7 +464,7 @@ Temp/bin/Debug/
  KinematicSoup.SceneFusion.Editor.dll
 
 [analyzerReferences]
-../../../../../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/
+../Program Files/Unity/Hub/Editor/6000.3.6f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/
  Unity.Properties.SourceGenerator.dll
  Unity.SourceGenerators.dll
  Unity.UIToolkit.SourceGenerator.dll

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6fa7b3cc972ead647a2e90b5f79ddf03
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 149309
+  packageName: 'Creator Kit: RPG'
+  packageVersion: 2.0
+  assetPath: Assets/Creator Kit - RPG/Art/Animations/Characters/Thief/Thief-Walk-N.anim
+  uploadId: 901168

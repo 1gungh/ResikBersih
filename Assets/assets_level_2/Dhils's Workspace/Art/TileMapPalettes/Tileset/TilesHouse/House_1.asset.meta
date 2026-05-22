@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bed4c835ed1e8ce419e85c39cd53c3bf
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 149309
+  packageName: 'Creator Kit: RPG'
+  packageVersion: 2.0
+  assetPath: Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/TilesHouse/House_1.asset
+  uploadId: 901168

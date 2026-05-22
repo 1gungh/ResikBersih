@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 212baef88ddd0b641bdc50935ba8457f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 149309
+  packageName: 'Creator Kit: RPG'
+  packageVersion: 2.0
+  assetPath: Assets/Creator Kit - RPG/Art/TileMapPalettes/Tileset/WaterCornersAnimated/WaterCorner_TopLeft.asset
+  uploadId: 901168

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7185eb1ee7a11414faf8b12bd4c4d94f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 149309
+  packageName: 'Creator Kit: RPG'
+  packageVersion: 2.0
+  assetPath: Assets/Creator Kit - RPG/Art/Animations/Characters/Base/Player-Walk-S.anim
+  uploadId: 901168
