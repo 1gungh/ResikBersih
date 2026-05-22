@@ -95,6 +95,7 @@ Assets/Creator Kit - RPG/
 Assets/Scripts/
  Player Controls.cs
  PlayerController.cs
+ SceneChanger.cs
 Temp/obj/Assembly-CSharp/.NETStandard,Version=v2.1.AssemblyAttributes.cs
 
 [metadataReferences]
