@@ -6,6 +6,7 @@ public class QuestManager : MonoBehaviour
     [Header("Trash UI")]
     public TMP_Text trashCountText;
     public GameObject questPanel;
+    public GameObject EnemyPrefab;
 
     [Header("Enemy Settings")]
     [Tooltip("Drag 5 enemy dari Hierarchy ke sini")]
@@ -20,8 +21,9 @@ public class QuestManager : MonoBehaviour
 
     private void Start()
     {
-        if (questPanel != null)
+        if (questPanel != null && EnemyPrefab != null )
             questPanel.SetActive(false);
+            EnemyPrefab.SetActive(false);
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -35,7 +37,6 @@ public class QuestManager : MonoBehaviour
             Destroy(other.gameObject);
             Debug.Log($"[QuestManager] Sampah diambil! {collectedTrash}/{totalTrash}");
 
-            // Cek apakah harus destroy enemy berikutnya
             int shouldKill = collectedTrash / trashPerEnemy;
             while (enemiesKilled < shouldKill && enemiesKilled < enemies.Length)
             {
@@ -59,6 +60,7 @@ public class QuestManager : MonoBehaviour
         questActive = true;
 
         if (questPanel != null)
+            EnemyPrefab.SetActive(true);
             questPanel.SetActive(true);
 
         UpdateUI();

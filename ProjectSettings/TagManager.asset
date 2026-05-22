@@ -54,6 +54,9 @@ TagManager:
   - name: Collision
     uniqueID: 3013944107
     locked: 0
+  - name: trash
+    uniqueID: 3274228661
+    locked: 0
   - name: Character
     uniqueID: 1750798615
     locked: 0
@@ -65,9 +68,6 @@ TagManager:
     locked: 0
   - name: TopDecoration
     uniqueID: 632309365
-    locked: 0
-  - name: trash
-    uniqueID: 3274228661
     locked: 0
   m_RenderingLayers:
   - Default
