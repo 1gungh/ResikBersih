@@ -93,14 +93,18 @@ Assets/assets_level_1/Creator Kit - RPG/
   TranslationAnimation.cs
   UserInterfaceAudio.cs
 Assets/assets_level_1/Scripts/
+ AmbulanceCutscene.cs
+ DialogueManager.cs
  Player Controls.cs
  PlayerController.cs
  SceneChanger.cs
+ TrashSpotDialogueTrigger.cs
 Assets/assets_level_2/
  Dhils's Workspace/NPC/NPCDialogue.cs
  Script/
   CameraFollow.cs
   enemy.cs
+  GameManager.cs
   IInteractable.cs
   MainMenuController.cs
   NPC.cs
