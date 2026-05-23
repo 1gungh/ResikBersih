@@ -95,10 +95,12 @@ Assets/assets_level_1/Creator Kit - RPG/
 Assets/assets_level_1/Scripts/
  AmbulanceCutscene.cs
  DialogueManager.cs
+ NewEmptyCSharpScript.cs
  Player Controls.cs
  PlayerController.cs
  SceneChanger.cs
  TrashSpotDialogueTrigger.cs
+ WinManager.cs
 Assets/assets_level_2/
  Dhils's Workspace/NPC/NPCDialogue.cs
  Script/

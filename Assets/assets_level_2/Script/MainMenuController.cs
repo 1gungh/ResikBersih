@@ -18,7 +18,7 @@ public class MainMenuController : MonoBehaviour
 
     public void PlayGame()
     {
-        SceneManager.LoadScene("Village (Level2)");
+        SceneManager.LoadScene("Village (Level1)");
     }
 
     public void ToggleHelp()
