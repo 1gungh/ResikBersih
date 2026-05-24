@@ -47,15 +47,15 @@ public class Enemy : MonoBehaviour
     }
 
     // Pakai Trigger karena Is Trigger = true di enemy
-    private void OnTriggerEnter2D(Collider2D other)
-    {
-        if (other.CompareTag("Player"))
-            DamagePlayer(other.gameObject);
-    }
+    private void OnCollisionEnter2D(Collision2D other)
+{
+    if (other.gameObject.CompareTag("Player"))
+        DamagePlayer(other.gameObject);
+}
 
-    private void OnTriggerStay2D(Collider2D other)
-    {
-        if (other.CompareTag("Player"))
-            DamagePlayer(other.gameObject);
-    }
+private void OnCollisionStay2D(Collision2D other)
+{
+    if (other.gameObject.CompareTag("Player"))
+        DamagePlayer(other.gameObject);
+}
 }

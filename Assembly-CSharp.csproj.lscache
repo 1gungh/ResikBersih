@@ -109,6 +109,7 @@ Assets/assets_level_2/
   GameManager.cs
   IInteractable.cs
   MainMenuController.cs
+  MonsterSound.cs
   NPC.cs
   PauseController.cs
   PauseMenuController.cs
