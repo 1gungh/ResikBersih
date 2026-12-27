@@ -11,16 +11,15 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e21a2be71a0d82841a9b0516114dcdd8, type: 3}
   m_Name: NewNPCDialogue
-  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
-  npcName: warga sekitar
+  m_EditorClassIdentifier: Assembly-CSharp::QuestNpcDialogue
+  npcName: Pak RT (Warga Desa)
   npcPortrait: {fileID: -1160325093310371271, guid: 79a56d9175430f949b9227c3fe8a1651, type: 3}
   dialogueLines:
-  - Kampung ini sudah sangat kotor
-  - tolong bantu kami membersihkan kampung ini agar ambulance bisa masuk dan  menyelamatkan
-    warga
-  - Tolong bersihkan  kampung ini sampe bersiih yaa!!
+  - Kampung Melati terkepung limbah dan Slime beracun! Ambulans belum bisa melintas masuk.
+  - Bima, gunakan Eco-Blaster [Klik Kiri] untuk memurnikan Slime dan [Spasi] untuk Dodge Roll melewati serangan!
+  - Bersihkan semua sampah di desa agar ambulans masuk dan Portal Level 2 terbuka!
   autoProgressLines: 
   autoProgressDelay: 2
-  typingSpeed: 0.01
-  voiceSound: {fileID: 0}
+  typingSpeed: 0.02
+  voiceSound: {fileID: 8300000, guid: 4afcd04189c25192397a304ee5f23ace, type: 3}
   voicePitch: 1

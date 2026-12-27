@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 5447173702910813658}
   m_Layer: 0
   m_Name: pak bos
-  m_TagString: Untagged
+  m_TagString: Boss
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -81,9 +81,9 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: -1510300567
-  m_SortingLayer: 1
-  m_SortingOrder: 0
+  m_SortingLayerID: -811064231
+  m_SortingLayer: 5
+  m_SortingOrder: 10
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1338824912998598975, guid: 170c738600d36a34da47344999f04684, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -126,12 +126,19 @@ MonoBehaviour:
   m_GameObject: {fileID: 988093348069579883}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 97ea972a4c97f8d4e865303d03004142, type: 3}
+  m_Script: {fileID: 11500000, guid: c76754a3df633f74267b25d7b7ac6ac0, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  moveSpeed: 2
-  target: {fileID: 0}
-  damage: 1
+  m_EditorClassIdentifier: Assembly-CSharp::BossController
+  bossName: Raja Sampah
+  maxHealth: 32
+  moveSpeed: 1.9
+  enragedSpeedMultiplier: 1.35
+  contactDamage: 1
+  arenaMin: {x: -10, y: -5}
+  arenaMax: {x: 10, y: 5.2}
+  attackInterval: 2.6
+  sludgeLifetime: 4.5
+  phase2BgmClip: {fileID: 8300000, guid: 020f544467eea9242b8e95cdef27d365, type: 3}
 --- !u!50 &2581476260110039721
 Rigidbody2D:
   serializedVersion: 5

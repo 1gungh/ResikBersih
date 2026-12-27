@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e21a2be71a0d82841a9b0516114dcdd8, type: 3}
+  m_Name: Dialogue_FinalBoss
+  m_EditorClassIdentifier: Assembly-CSharp::QuestNpcDialogue
+  npcName: Penjaga Desa
+  npcPortrait: {fileID: -1160325093310371271, guid: 79a56d9175430f949b9227c3fe8a1651, type: 3}
+  dialogueLines:
+  - Kita tiba di pusat TPA! Di sanalah Raja Sampah bersemayam.
+  - Bersihkan sampah arena DAN tembaki dia dengan Eco-Blaster [Klik Kiri] untuk meruntuhkan kekuatannya!
+  - Ingat: Dodge Roll [Spasi] membuatmu kebal sesaat menembus peluru. Selamatkan Kampung Melati!
+  autoProgressLines: 
+  autoProgressDelay: 2
+  typingSpeed: 0.02
+  voiceSound: {fileID: 8300000, guid: 4afcd04189c25192397a304ee5f23ace, type: 3}
+  voicePitch: 1

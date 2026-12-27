@@ -1,7 +1,4 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using RPGM.UI;
-using UnityEngine;
+﻿using UnityEngine;
 
 namespace RPGM.Gameplay
 {
@@ -19,19 +16,34 @@ namespace RPGM.Gameplay
 
         override public void OnStateUpdate(Animator animator, AnimatorStateInfo stateInfo, int layerIndex)
         {
+            if (clips == null || clips.Length == 0) return;
+
             var t = stateInfo.normalizedTime % 1;
             if (lastNormalizedTime < leftFoot && t >= leftFoot)
             {
-                UserInterfaceAudio.PlayClip(clips[clipIndex]);
-                clipIndex = (clipIndex + 1) % clips.Length;
+                PlayFootstep(animator);
             }
             if (lastNormalizedTime < rightFoot && t >= rightFoot)
             {
-                UserInterfaceAudio.PlayClip(clips[clipIndex]);
-                clipIndex = (clipIndex + 1) % clips.Length;
+                PlayFootstep(animator);
             }
             lastNormalizedTime = t;
+        }
 
+        private void PlayFootstep(Animator animator)
+        {
+            var clip = clips[clipIndex];
+            clipIndex = (clipIndex + 1) % clips.Length;
+            if (clip == null) return;
+
+            if (GameAudioManager.Instance != null)
+            {
+                GameAudioManager.Instance.PlaySFX(clip, 0.25f, Random.Range(0.92f, 1.08f));
+            }
+            else if (animator != null)
+            {
+                AudioSource.PlayClipAtPoint(clip, animator.transform.position, 0.25f);
+            }
         }
     }
 }

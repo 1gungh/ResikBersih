@@ -224,7 +224,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 50763111162ccdc41b9aafa9a9b7057d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MonsterSound
+  m_EditorClassIdentifier: Assembly-CSharp::ProximityAudioTrigger
 --- !u!1 &1825700900196231961
 GameObject:
   m_ObjectHideFlags: 0
@@ -413,7 +413,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 50763111162ccdc41b9aafa9a9b7057d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MonsterSound
+  m_EditorClassIdentifier: Assembly-CSharp::ProximityAudioTrigger
 --- !u!1 &4230995116852342413
 GameObject:
   m_ObjectHideFlags: 0
@@ -602,7 +602,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 50763111162ccdc41b9aafa9a9b7057d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MonsterSound
+  m_EditorClassIdentifier: Assembly-CSharp::ProximityAudioTrigger
 --- !u!1 &5039561111925962424
 GameObject:
   m_ObjectHideFlags: 0
@@ -791,7 +791,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 50763111162ccdc41b9aafa9a9b7057d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MonsterSound
+  m_EditorClassIdentifier: Assembly-CSharp::ProximityAudioTrigger
 --- !u!1 &6316524061513337143
 GameObject:
   m_ObjectHideFlags: 0
@@ -980,7 +980,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 50763111162ccdc41b9aafa9a9b7057d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MonsterSound
+  m_EditorClassIdentifier: Assembly-CSharp::ProximityAudioTrigger
 --- !u!1001 &1345975630559762847
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1093,7 +1093,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 97ea972a4c97f8d4e865303d03004142, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  m_EditorClassIdentifier: Assembly-CSharp::SlimeMonster
   moveSpeed: 1.5
   target: {fileID: 0}
   damage: 1
@@ -1256,7 +1256,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 97ea972a4c97f8d4e865303d03004142, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  m_EditorClassIdentifier: Assembly-CSharp::SlimeMonster
   moveSpeed: 1.5
   target: {fileID: 0}
   damage: 1
@@ -1419,7 +1419,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 97ea972a4c97f8d4e865303d03004142, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  m_EditorClassIdentifier: Assembly-CSharp::SlimeMonster
   moveSpeed: 1.5
   target: {fileID: 0}
   damage: 1
@@ -1577,7 +1577,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 97ea972a4c97f8d4e865303d03004142, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  m_EditorClassIdentifier: Assembly-CSharp::SlimeMonster
   moveSpeed: 1.5
   target: {fileID: 0}
   damage: 1
@@ -1740,7 +1740,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 97ea972a4c97f8d4e865303d03004142, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  m_EditorClassIdentifier: Assembly-CSharp::SlimeMonster
   moveSpeed: 1.5
   target: {fileID: 0}
   damage: 1
